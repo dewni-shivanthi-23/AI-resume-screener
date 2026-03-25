@@ -1,0 +1,7 @@
+streamlit
+pdfplumber
+sentence-transformers
+transformers
+torch
+fpdf
+openai
